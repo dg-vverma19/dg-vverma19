@@ -1,7 +1,7 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=690C0C&background=000000&multiline=true&width=600&height=80&lines=Welcome+to+Vivaan+Verma's+Github+;Interested+in+AI%2FML" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=D61919&background=000000&multiline=true&width=600&height=200&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning" alt="Typing SVG" /></a>
 
 
-I have currently re-added all of my past projects on 12/16/2026
+I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
 
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

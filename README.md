@@ -29,6 +29,12 @@ I have added my previous projects onto GitHub. These projects were developed muc
 </p>
 
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
+</p>
+
+
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

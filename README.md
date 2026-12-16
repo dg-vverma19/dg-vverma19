@@ -1,3 +1,5 @@
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=690C0C&background=FFFFFF&width=435&lines=Welcome+to+Vivaan+Verma's+Github+;Interested+in+AI%2FML" alt="Typing SVG" /></a>
+
 
 I have currently re-added all of my past projects on 12/16/2026
 

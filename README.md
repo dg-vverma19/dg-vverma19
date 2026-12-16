@@ -1,6 +1,6 @@
 ## Hi, I'm Vivaan 
 
-I focus on building software and machine learning tools that provide significant impact on communities.
+I focus on building software and machine learning tools that provide significant impact to communities.
 
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

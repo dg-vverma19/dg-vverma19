@@ -20,11 +20,12 @@ I have added my previous projects onto GitHub. These projects were developed muc
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dg-vverma19&theme=github_dark" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dg-vverma19&theme=aura_dark" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dg-vverma19&theme=github_dark" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dg-vverma19&theme=aura_dark" width="49%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dg-vverma19&theme=aura_dark&utcOffset=-8" width="49%"/>
 </p>
 
 

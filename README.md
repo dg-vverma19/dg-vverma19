@@ -17,6 +17,20 @@ I have added my previous projects onto GitHub. These projects were developed muc
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" alt="Scikit-learn"/>
 </p>
 
+
+## Featured Projects
+
+[![EverRemember](GitHub-Showcase/showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
+
+[![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
+</p>
+
+
+
 ## GitHub Activity
 
 <p align="center">
@@ -28,18 +42,6 @@ I have added my previous projects onto GitHub. These projects were developed muc
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dg-vverma19&theme=aura_dark&utcOffset=-8" width="49%"/>
 </p>
 
-
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
-</p>
-
-
-## Featured Projects
-
-[![EverRemember](GitHub-Showcase/showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
-
-[![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
 
 
 <!--

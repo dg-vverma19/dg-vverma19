@@ -3,6 +3,15 @@
 
 I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
 
+
+
+## Featured Projects
+
+[![EverRemember](GitHub-Showcase/showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
+
+[![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
+
+
 ## Languages & Technologies
 
 ### Programming & Web Development
@@ -16,16 +25,6 @@ I have added my previous projects onto GitHub. These projects were developed muc
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" alt="Plotly"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" alt="Scikit-learn"/>
 </p>
-
-
-## Featured Projects
-
-[![EverRemember](GitHub-Showcase/showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
-
-[![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
-
-
-
 
 
 

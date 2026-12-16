@@ -30,4 +30,4 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF535D)](https://github.com/dg-vverma19?tab=repositories)
 [![Devpost](https://img.shields.io/badge/Devpost-000000?style=for-the-badge&logo=devpost&logoColor=FF535D)](https://devpost.com/software/everremember)
-[![LinkedIn](GitHub-Showcase/showcase/linkedin.svg)](https://www.linkedin.com/in/vivaan-v-aa14893b7/)
+[![LinkedIn](GitHub-Showcase/showcase/linkedin.svg)](https://www.linkedin.com/in/vivaan-verma-aa14893b7/)

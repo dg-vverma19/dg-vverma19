@@ -3,6 +3,10 @@
 
 I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
 
+## Languages + Technologies
+
+![My Skills](https://skillicons.dev/icons?i=python,java,html,css,sklearn,flask,pandas,numpy)
+
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

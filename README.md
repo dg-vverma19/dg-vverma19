@@ -25,13 +25,15 @@ I have added my previous projects onto GitHub. These projects were developed muc
 [![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
 
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
-</p>
+
 
 
 
 ## GitHub Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
+</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dg-vverma19&theme=aura_dark" width="100%"/>

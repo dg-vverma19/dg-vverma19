@@ -1,6 +1,4 @@
-## Hi, I'm Vivaan 
 
-I focus on building software and machine learning tools that provide significant impact to communities.
 I have currently re-added all of my past projects on 12/16/2026
 
 <!--

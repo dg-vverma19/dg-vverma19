@@ -1,7 +1,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=FF535D&background=000000&multiline=true&width=600&height=80&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning+and+AI" alt="Vivaan Verma — Machine learning and AI" /></a>
 
 > **Portfolio update · December 16, 2026**  
-> I uploaded earlier coursework and personal projects together so they're easy to explore. For instance, I built EverRemember with my team from August-October.
+> I uploaded earlier coursework and personal projects together so they're easy to explore. For instance, I built EverRemember with my team from August 2026 -October 2026.
 
 ## Featured Projects
 

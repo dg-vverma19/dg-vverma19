@@ -35,6 +35,13 @@ I have added my previous projects onto GitHub. These projects were developed muc
 </p>
 
 
+## Featured Projects
+
+[![EverRemember](showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
+
+[![Screen Time Analysis](showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
+
+
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

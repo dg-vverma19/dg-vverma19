@@ -30,9 +30,4 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF535D)](https://github.com/dg-vverma19?tab=repositories)
 [![Devpost](https://img.shields.io/badge/Devpost-000000?style=for-the-badge&logo=devpost&logoColor=FF535D)](https://devpost.com/software/everremember)
-
-<!-- Optional: replace the placeholders with your public details, then remove the opening and closing comment markers.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=BB1727&label=in)](https://www.linkedin.com/in/YOUR-HANDLE/)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FF535D)](mailto:YOUR-PUBLIC-EMAIL)
--->
-
+[![LinkedIn](GitHub-Showcase/showcase/linkedin.svg)](https://www.linkedin.com/in/vivaan-v-aa14893b7/)

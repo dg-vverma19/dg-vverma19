@@ -3,10 +3,19 @@
 
 I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
 
-## Languages + Technologies
+## Languages & Technologies
 
-![My Skills](https://skillicons.dev/icons?i=python,java,html,css,sklearn,flask,pandas,numpy)
+### Programming & Web Development
+![Languages](https://skillicons.dev/icons?i=python,java,html,css,flask)
 
+### Machine Learning & Data Science
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" alt="Plotly"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" alt="Scikit-learn"/>
+</p>
 <!--
 **dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

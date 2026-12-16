@@ -37,9 +37,9 @@ I have added my previous projects onto GitHub. These projects were developed muc
 
 ## Featured Projects
 
-[![EverRemember](showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
+[![EverRemember](GitHub-Showcase/showcase/everremember.png)](https://github.com/dg-vverma19/EverRemember_public)
 
-[![Screen Time Analysis](showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
+[![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
 
 
 <!--

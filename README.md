@@ -1,9 +1,7 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=D61919&background=000000&multiline=true&width=600&height=80&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning+and+AI" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=FF535D&background=000000&multiline=true&width=600&height=80&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning+and+AI" alt="Vivaan Verma — Machine learning and AI" /></a>
 
-
-I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
-
-
+> **Portfolio update · December 16, 2026**  
+> I uploaded earlier coursework and personal projects together so they're easy to explore. I built Screen Time Analysis during UW’s summer term and started EverRemember with my team in August.
 
 ## Featured Projects
 
@@ -11,51 +9,30 @@ I have added my previous projects onto GitHub. These projects were developed muc
 
 [![Screen Time Analysis](GitHub-Showcase/showcase/screen-time.png)](https://github.com/dg-vverma19/Screen-Time-Analysis-)
 
-
 ## Languages & Technologies
 
-### Programming & Web Development
-![Languages](https://skillicons.dev/icons?i=python,java,html,css,flask)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF535D) ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF535D) ![HTML](https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=FF535D) ![CSS](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=FF535D) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=FF535D)
 
-### Machine Learning & Data Science
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg" width="48" alt="Plotly"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" alt="Scikit-learn"/>
-</p>
-
-
+![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FF535D) ![pandas](https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=FF535D) ![Plotly](https://img.shields.io/badge/Plotly-000000?style=for-the-badge&logo=plotly&logoColor=FF535D) ![scikit-learn](https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FF535D)
 
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Contribution Snake"/>
-</p>
+<img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/profile-details.svg" width="100%" alt="Contributions over the past year">
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dg-vverma19&theme=aura_dark" width="100%"/>
+  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/repos-per-language.svg" width="49%" alt="Languages by repository">
+  <img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/productive-time.svg" width="49%" alt="Commits by hour, UTC minus eight">
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dg-vverma19&theme=aura_dark" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dg-vverma19&theme=aura_dark&utcOffset=-8" width="49%"/>
-</p>
+<img src="https://raw.githubusercontent.com/dg-vverma19/dg-vverma19/output/snake.svg" width="100%" alt="Animated contribution calendar">
 
+## Connect
 
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF535D)](https://github.com/dg-vverma19?tab=repositories)
+[![Devpost](https://img.shields.io/badge/Devpost-000000?style=for-the-badge&logo=devpost&logoColor=FF535D)](https://devpost.com/software/everremember)
 
-<!--
-**dg-vverma19/dg-vverma19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<!-- Optional: replace the placeholders with your public details, then remove the opening and closing comment markers.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=BB1727&label=in)](https://www.linkedin.com/in/YOUR-HANDLE/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FF535D)](mailto:YOUR-PUBLIC-EMAIL)
 -->
+

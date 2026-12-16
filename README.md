@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=D61919&background=000000&multiline=true&width=600&height=200&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=800&color=D61919&background=000000&multiline=true&width=600&height=80&lines=Welcome+to+Vivaan+Verma's+GitHub+;Exploring+Machine+Learning+and+AI" alt="Typing SVG" /></a>
 
 
 I have added my previous projects onto GitHub. These projects were developed much earlier than the commit dates. 12/16/2026
